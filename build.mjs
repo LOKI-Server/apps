@@ -7,7 +7,7 @@ import { join } from "node:path";
 const OUT = "_site";
 const FIELDS = ["id", "name", "description", "source", "version", "url", "sha256", "size", "sdk", "capabilities"];
 const REQUIRED = ["id", "name", "version", "url", "sha256", "size", "sdk"];
-const CAPABILITIES = ["database", "uploads", "forms", "storage", "realtime"];
+const CAPABILITIES = ["database", "uploads", "forms", "storage", "realtime", "outbound", "personal-storage"];
 const ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const SEMVER = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/;
 const HTTPS = /^https:\/\/\S{1,2040}$/;

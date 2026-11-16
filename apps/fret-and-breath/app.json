@@ -1,0 +1,14 @@
+{
+  "id": "fret-and-breath",
+  "name": "Fret & Breath",
+  "description": "A private practice library for guitar tabs and ocarina fingerings.",
+  "source": "https://github.com/LOKI-Server/fret-and-breath",
+  "version": "0.1.0",
+  "url": "https://github.com/LOKI-Server/fret-and-breath/releases/download/v0.1.0/fret-and-breath-0.1.0.loki-app",
+  "sha256": "67b1d070b2cadb3b2f7a15a19c9633eefe51dc42f2912a39188bec35ab2e1442",
+  "size": 198349,
+  "sdk": "0.7.0",
+  "capabilities": [
+    "database"
+  ]
+}
