@@ -1,0 +1,16 @@
+{
+  "id": "media-downloader",
+  "name": "Media Downloader",
+  "description": "Save videos and audio from YouTube and the other sites yt-dlp supports, using the yt-dlp installed on your server.",
+  "source": "https://github.com/LOKI-Server/media-downloader",
+  "version": "0.2.1",
+  "url": "https://github.com/LOKI-Server/media-downloader/releases/download/v0.2.1/media-downloader-0.2.1.loki-app",
+  "sha256": "fa76f21ba8d0dd8ce005dff168b97a44c4f56f839145d3d45da744db9acfe0e7",
+  "size": 172443,
+  "sdk": "0.9.0",
+  "capabilities": [
+    "outbound",
+    "database",
+    "storage"
+  ]
+}
